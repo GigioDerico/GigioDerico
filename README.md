@@ -52,16 +52,21 @@ Gosto de pegar um produto desde a ideia: entender a regra de negócio, desenhar 
       <code>Next.js 15</code> <code>TypeScript</code> <code>Postgres</code> <code>Drizzle</code>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/GigioDerico/lumy">Lumy</a></h3>
+      Gestão de salões de beleza, da agenda às comissões, com relatórios em PDF e Excel.<br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>React Query</code> <code>shadcn/ui</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/GigioDerico/tribuna">Tribuna</a></h3>
       Teleprompter Android que acompanha a voz de quem fala em tempo real, 100% offline.<br/><br/>
       <code>Kotlin</code> <code>Jetpack Compose</code> <code>Vosk</code>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/GigioDerico/financeControl">FinControl</a></h3>
-      Controle financeiro pessoal e empresarial: contas, cartões, faturas e parcelamentos.<br/><br/>
-      <code>React</code> <code>TypeScript</code> <code>Supabase</code>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GigioDerico/Jwgestao">JW Gestão</a></h3>
+      Organização de congregações: membros, reuniões, designações e escalas, com notificações em tempo real, exportação em PDF e JPG e app Android.<br/><br/>
+      <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Capacitor</code>
     </td>
   </tr>
 </table>
@@ -83,3 +88,4 @@ Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/giorgioderico/).
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2B0A,100:0D1117&height=110&section=footer" width="100%" alt="" />
 
 </div>
+
